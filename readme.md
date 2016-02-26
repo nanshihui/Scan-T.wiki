@@ -1,1 +1,1 @@
-## if you have something confuse , try to let me know
+## if you have something confused , try to let me know
