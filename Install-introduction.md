@@ -50,6 +50,7 @@ mysql -uroot -p datap -e 'source /toolforspider-master/spidermanage/sqldata/Dump
 add your username and password in usertable
 ## add css file
 * PATH:/toolforspider-master/spidermanage/common_static/nmaptool/css/bootstrap/ 
+
 create floder named lib and download css below 
 ``` bash
 http://cine9deabril.com.br/fn/jquery/jquery-ui-1.10.2.custom/css/custom-theme/jquery-ui-1.10.2.custom.css
