@@ -15,7 +15,7 @@ unzip master.zip
 cd toolforspider-master/
 
 ```
-## install package
+## Install package
 ``` bash
 pip install MySQL-python
 pip install BeautifulSoup==3.2.1
@@ -48,7 +48,7 @@ mysql -uroot -p datap -e 'source /toolforspider-master/spidermanage/sqldata/Dump
 ``` 
 ### add your username
 add your username and password in usertable
-## add css file
+## Add css file
 * PATH:/toolforspider-master/spidermanage/common_static/nmaptool/css/bootstrap/ 
 
 create floder named lib and download css below 
@@ -56,7 +56,7 @@ create floder named lib and download css below
 http://cine9deabril.com.br/fn/jquery/jquery-ui-1.10.2.custom/css/custom-theme/jquery-ui-1.10.2.custom.css
 https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.css
 ``` 
-## add logfile
+## Add logfile
 ``` bash
 mkdir spidermanage/lib/
 touch spidermanage/lib/__init__.py
@@ -65,4 +65,8 @@ add the following code to spidermanage/lib/logger.py
 ``` bash
 def initLog(a,b,c):
     pass
+``` 
+## Start
+``` bash
+python spidermanage/manage.py runserver 0.0.0.0:80
 ``` 
