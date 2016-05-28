@@ -1,13 +1,13 @@
 # Linux
 ## Prepare the environment
-`
+``` bash
 apt-get update 
 apt-get install -y nmap
 apt-get install -y libjson-c-dev libjson-c2  libjson0 libjson0-dev
 apt-get install -y redis-server zmap libffi-dev libssl-dev python-pip libmysqlclient-dev
 apt-get install -y wget unzip
 apt-get install mysql-server
-`
+```
 ## Get the code
 `
 wget https://github.com/nanshihui/toolforspider/archive/master.zip
