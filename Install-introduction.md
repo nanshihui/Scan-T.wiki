@@ -41,7 +41,8 @@ mysql -uroot -p -e 'create database datap'
 ``` 
 
 ### change password
-change you sql password in spidermanage/spidertool/config.py
+change you sql password both in spidermanage/spidertool/config.py
+toolforspider/spidermanage/spidermanage/settings.py
 ### import the data structure
 ``` bash
 mysql -uroot -p datap -e 'source /toolforspider-master/spidermanage/sqldata/Dump20160331.sql'
