@@ -107,5 +107,5 @@ def initLog(logfile, level=2, verbose=False):
 ``` 
 ## Start
 ``` bash
-python spidermanage/manage.py runserver 0.0.0.0:80
+python spidermanage/manage.py runserver 0.0.0.0:80 --insecure
 ``` 
