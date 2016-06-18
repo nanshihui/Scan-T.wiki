@@ -10,9 +10,9 @@ apt-get install mysql-server
 ```
 ## Get the code
 ``` bash
-wget https://github.com/nanshihui/toolforspider/archive/master.zip
+wget https://github.com/nanshihui/Scan-T/archive/master.zip
 unzip master.zip 
-cd toolforspider-master/
+cd Scan-T-master/
 
 ```
 ## Install package
@@ -42,15 +42,15 @@ mysql -uroot -p -e 'create database datap'
 
 ### change password
 change you sql password both in spidermanage/spidertool/config.py
-toolforspider/spidermanage/spidermanage/settings.py
+Scan-T/spidermanage/spidermanage/settings.py
 ### import the data structure
 ``` bash
-mysql -uroot -p datap -e 'source /toolforspider-master/spidermanage/sqldata/Dump20160331.sql'
+mysql -uroot -p datap -e 'source /Scan-T-master/spidermanage/sqldata/Dump20160331.sql'
 ``` 
 ### add your username
 add your username and password in usertable
 ## Add css file
-* PATH:/toolforspider-master/spidermanage/common_static/nmaptool/css/bootstrap/ 
+* PATH:/Scan-T-master/spidermanage/common_static/nmaptool/css/bootstrap/ 
 
 create floder named lib and download css below 
 ``` bash
