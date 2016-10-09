@@ -1,4 +1,6 @@
 # Linux
+## Kali
+if your environment is kali, you can directly run the environment.sh file in setup.and ignore the following steps.
 ## Prepare the environment
 ``` bash
 apt-get update 
