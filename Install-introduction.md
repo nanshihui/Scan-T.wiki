@@ -1,5 +1,5 @@
 # Kali
-if your environment is kali, you can directly run the environment.sh file in setup.and ignore the following steps.However do remember change you sql password both in 
+if your environment is kali, you can directly run the environment.sh file in the "setup" document, and ignore the following steps. However do remember to change your database's password both in 
 * spidermanage/spidertool/config.py
 * Scan-T/spidermanage/spidermanage/settings.py
 
