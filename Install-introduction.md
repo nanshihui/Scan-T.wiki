@@ -13,6 +13,9 @@ apt-get install -y libjson-c-dev libjson-c2  libjson0 libjson0-dev
 apt-get install -y redis-server zmap libffi-dev libssl-dev python-pip libmysqlclient-dev
 apt-get install -y wget unzip
 apt-get install mysql-server
+apt-get install python-mysqldb
+apt-get install mysql-client
+apt-get -y install python-dev
 ```
 ## Get the code
 ``` bash
@@ -27,7 +30,7 @@ pip install MySQL-python
 pip install BeautifulSoup==3.2.1
 pip install beautifulsoup4==4.4.1
 pip install Django==1.9
-pip install python-nmap==0.5.0.post1
+pip install python-nmap==0.5.0
 pip install DBUtils==1.1
 pip install paramiko==1.16.0
 pip install ruamel.ordereddict==0.4.9
@@ -38,6 +41,9 @@ pip install pycrypto==2.6.1
 pip install dozer
 pip install faulthandler
 pip install apscheduler
+pip install gevent
+pip install redis
+pip install chardet
 
 ```
 ## Set the mysql config
