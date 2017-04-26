@@ -1,8 +1,8 @@
-# Kali
-if your environment is kali, you can directly run the environment.sh (**I don't recommend using it due to critical failures in Kali rolling**) file in the "setup" directory, and ignore the following steps. However do remember to change your database's password both in 
+# Kali,Ubuntu
+if your environment is kali or ubuntu, you can directly run the environment.sh (**remember add your mysql username and password in environment.sh file first**) file in the "setup" directory, and ignore the following steps. However do remember to change your database's password both in 
 * `Scan-T/spidermanage/spidertool/config.py`
 * `Scan-T/spidermanage/spidermanage/settings.py`
-
+if you are in China, you can just run file setup.sh (**remember add your mysql username and password in setup.sh file first**) which can install quickly
 
 # Other Linux
 ## Prepare the environment
