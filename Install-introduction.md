@@ -2,6 +2,7 @@
 if your environment is kali or ubuntu, you can directly run the environment.sh (**remember add your mysql username and password in environment.sh file first and run with sudo**) file in the "setup" directory, and ignore the following steps, However do remember to change your database's password both in 
 * `Scan-T/spidermanage/spidertool/config.py`
 * `Scan-T/spidermanage/spidermanage/settings.py`
+
 the Scan-T's default username and password is admin,admin.
 
 if you are in China, you can just run file setup.sh (**remember add your mysql username and password in setup.sh file first**) which can install quickly
