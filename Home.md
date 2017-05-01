@@ -1,5 +1,5 @@
-Welcome to the toolforspider wiki!
-this project include a web interface and code about spider
+Welcome to the Scan-T wiki!
+this project include a web interface and code about crawler
 
 # Install
    Before install，you have to make sure that you already have nmap and zmap .If not , you can directly install from document named spidermanage\spidertool . There is a folder called zmap-2.1. By the way， the version of nmap must greater than 7.
